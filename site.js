@@ -42,7 +42,7 @@
     const depositEl = est.querySelector('[data-est-deposit]');
     const weeksEl = est.querySelector('[data-est-weeks]');
     const ctaEl = est.querySelector('[data-est-cta]');
-    const contactEmail = est.dataset.email || 'tianyi_ling@zju.edu.cn';
+    const contactEmail = est.dataset.email || 'seasonslingshadow@gmail.com';
 
     const update = () => {
       let total = 0;
