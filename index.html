@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#472913">
+  <title>Ling Digital Studio · Tianyi Ling, UK Sole Trader</title>
+  <meta name="description" content="Independent UK brand identity, web interface design, and frontend engineering studio operated by sole trader Tianyi Ling, billed in GBP.">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <header class="site-nav wrap">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="index.html">Ling Digital Studio</a>
+      <nav class="site-nav__links" aria-label="Primary">
+        <a class="link" href="#about">Practice</a>
+        <a class="link" href="#work">Work</a>
+        <a class="link" href="#pricing">Pricing</a>
+      </nav>
+      <a class="site-nav__action" href="#pricing">Request invoice</a>
+      <button class="site-nav__toggle" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </header>
+
+  <div class="mobile-sheet" id="mobile-menu" hidden>
+    <div class="mobile-sheet__top">
+      <a class="site-nav__brand" href="index.html">Ling Digital Studio</a>
+      <button type="button" data-menu-close>Close</button>
+    </div>
+    <nav class="mobile-sheet__nav" aria-label="Mobile">
+      <a href="#about">Practice</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Fees in GBP</a>
+      <a href="#faq">Policies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="small muted">Tianyi Ling, UK Sole Trader · tianyi_ling@zju.edu.cn</p>
+  </div>
+
+  <main>
+    <!-- Hero: Three prints, one line -->
+    <section class="hero wrap">
+      <div class="grid hero__rail">
+        <div class="hero__col-left">
+          <figure class="hero__print-small">
+            <img class="cover" src="assets/guy-s-hospital-london-england-tower.webp" width="1022" height="1024" alt="Monolithic concrete facade of Guy's Tower against an overcast London sky" fetchpriority="high">
+          </figure>
+          <div class="hero__copy">
+            <h1 class="display lines">
+              <span class="line"><span data-line style="--i:0">Brand &amp; web</span></span>
+              <span class="line"><span data-line style="--i:1">craft in GBP.</span></span>
+            </h1>
+            <p class="hero__lead" data-load style="--d:320ms">Tianyi Ling designs custom brand identities, UI systems, and production websites as a UK sole trader, billed in Pounds Sterling via online invoice.</p>
+            <a class="button button--ochre" data-load style="--d:400ms" href="#pricing">See GBP fees</a>
+          </div>
+        </div>
+
+        <div class="hero__col-center">
+          <figure class="hero__print-tall shutter">
+            <img class="cover" src="assets/studio-manual.jpg" width="900" height="1200" alt="Open print brand identity manual showing tonal swatches and grid proportions on a walnut desk" fetchpriority="high">
+          </figure>
+          <p class="hero__caption">Printed brand specification and grid system proof</p>
+        </div>
+
+        <div class="hero__col-right">
+          <figure class="hero__print-wide" data-load style="--d:240ms">
+            <img class="cover" src="assets/studio-interface.jpg" width="1344" height="768" alt="Matte studio display showing modular brown and olive interface geometry beside paper grids and a brass ruler" fetchpriority="high">
+          </figure>
+          <p class="hero__caption">Production design tokens and layout study</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: About — Wide photo, colour tile, facts -->
+    <section id="about" class="about wrap grid">
+      <div class="about__intro" data-reveal>
+        <h2 class="head">Sole trader practice</h2>
+        <p class="lead">Direct independent consulting without agency layers. Clients work with Tianyi Ling from initial identity architecture through shipped HTML and CSS.</p>
+      </div>
+
+      <aside class="about__legal-aside" data-reveal>
+        <p><strong>Legal trading disclosure:</strong> Tianyi Ling, operating as a UK Sole Trader trading as Ling Digital Studio.</p>
+        <p>All project statements of work, milestone invoices, and digital handoffs are settled in Pounds Sterling (GBP) through Stripe Payments UK Limited.</p>
+      </aside>
+
+      <div class="about__photo-wrap" data-reveal>
+        <figure class="about__photo">
+          <img class="cover drift" src="assets/brownfield-estate-buildings.jpg" width="1920" height="1185" alt="Precast concrete residential and studio blocks at Brownfield Estate in East London" loading="lazy" decoding="async">
+        </figure>
+        <div class="about__overlay-card">
+          <p>Digital services only: Figma design systems, brand manuals, and clean static web engineering delivered directly to client repositories in two to six weeks.</p>
+        </div>
+      </div>
+
+      <div class="about__right" data-reveal>
+        <div class="about__tile">
+          <svg viewBox="0 0 260 130" aria-hidden="true">
+            <path d="M18 105 L54 96 L82 64 L118 68 L142 36 L190 22 L238 44 L232 98 L175 112 L96 108 Z" fill="rgba(43,23,10,0.16)"></path>
+            <path d="M54 96 L82 64 L118 68 L142 36 L190 22" fill="none" stroke="#2b170a" stroke-width="2.5"></path>
+            <circle cx="190" cy="22" r="7" fill="#2b170a"></circle>
+          </svg>
+          <p class="small">Remote UK studio operating on GMT/BST hours with fixed milestone invoicing.</p>
+        </div>
+
+        <dl class="about__facts">
+          <div>
+            <dt class="about__fact-k">Legal status</dt>
+            <dd class="about__fact-v">UK Sole Trader</dd>
+          </div>
+          <div>
+            <dt class="about__fact-k">Currency</dt>
+            <dd class="about__fact-v">Pounds Sterling (GBP)</dd>
+          </div>
+          <div>
+            <dt class="about__fact-k">Turnaround</dt>
+            <dd class="about__fact-v">Two to six weeks</dd>
+          </div>
+          <div>
+            <dt class="about__fact-k">Correspondence</dt>
+            <dd class="about__fact-v" data-uk-address>London, United Kingdom</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Section 2: Work — Loose scatter with pauses -->
+    <section id="work" class="work wrap grid">
+      <div class="work__head" data-reveal>
+        <h2 class="head">Selected craft</h2>
+      </div>
+
+      <article class="work__item work__item--left" data-reveal>
+        <span class="work__label">Brand Specification &amp; Stationery</span>
+        <figure class="work__media">
+          <img class="cover" src="assets/studio-swatches.jpg" width="900" height="1200" alt="Uncoated paper swatches in bone, ochre, olive, and espresso brown beside a fountain pen and envelope" loading="lazy" decoding="async">
+        </figure>
+        <p class="work__desc">Custom logotypes, typographic scales, and print-ready tactile palette manuals delivered as vector masters.</p>
+      </article>
+
+      <p class="work__remark" data-reveal>Every deliverable ships as readable source files, never locked inside proprietary site builders.</p>
+
+      <article class="work__item work__item--right" data-reveal>
+        <span class="work__label">Architectural South Bank Study</span>
+        <figure class="work__media">
+          <img class="cover" src="assets/south-bank-london-brutalist-angles.jpg" width="1096" height="1469" alt="Intersecting concrete walkways and angled piers at South Bank in London" loading="lazy" decoding="async">
+        </figure>
+        <p class="work__desc">Grid geometry informed by post-war London civic structures and durable contrast.</p>
+      </article>
+
+      <article class="work__item work__item--wide" data-reveal>
+        <span class="work__label">Interface Systems &amp; Frontend Builds</span>
+        <figure class="work__media">
+          <img class="cover" src="assets/studio-interface.jpg" width="1344" height="768" alt="Studio monitor displaying structured brown and olive layout blocks with physical desk proofs" loading="lazy" decoding="async">
+        </figure>
+        <p class="work__desc">Accessible semantic HTML, design token CSS, and zero-dependency client scripts engineered for rapid load speed.</p>
+      </article>
+
+      <article class="work__item work__item--closing" data-reveal>
+        <span class="work__label">Design Guidelines &amp; Print Tokens</span>
+        <figure class="work__media">
+          <img class="cover" src="assets/studio-manual.jpg" width="900" height="1200" alt="Open editorial specification book displaying proportion grids and olive bookmark ribbon" loading="lazy" decoding="async">
+        </figure>
+        <p class="work__desc">Documented type hierarchies, spacing ratios, and component usage rules for product teams.</p>
+      </article>
+
+      <div class="work__spec-note" data-reveal>
+        <h3>How digital fulfilment works</h3>
+        <p>Each commission opens with a written scope sheet stating exact deliverables, GBP price, and milestone dates. Work proceeds in weekly check-ins through a shared review URL and finalises with full repository and source handoff.</p>
+        <p>No recurring software lock-in or hidden licensing fees.</p>
+      </div>
+    </section>
+
+    <!-- Section 3: Pricing — Menu + Interactive GBP Scope Estimator -->
+    <section id="pricing" class="pricing wrap grid">
+      <div class="pricing__left" data-reveal>
+        <h2 class="head">Fees in GBP</h2>
+        <p class="pricing__currency">All prices are quoted and settled in British Pounds Sterling (GBP). Standard payment terms: 50% booking deposit prior to kickoff, 50% upon signed-off digital handoff.</p>
+
+        <div class="estimator" data-ui data-estimator data-email="tianyi_ling@zju.edu.cn">
+          <h3 class="est__title">Scope &amp; invoice builder</h3>
+          <p class="est__hint">Select deliverables to calculate your GBP estimate and milestone deposit.</p>
+          <div class="est__options">
+            <label class="est__opt">
+              <span class="est__opt-label">
+                <input type="checkbox" checked data-name="Brand Identity System" data-gbp="1450" data-weeks="2">
+                <span>Brand Identity System</span>
+              </span>
+              <span class="nums">£1,450</span>
+            </label>
+            <label class="est__opt">
+              <span class="est__opt-label">
+                <input type="checkbox" data-name="UI Design System & Tokens" data-gbp="1800" data-weeks="2">
+                <span>UI Design System</span>
+              </span>
+              <span class="nums">£1,800</span>
+            </label>
+            <label class="est__opt">
+              <span class="est__opt-label">
+                <input type="checkbox" checked data-name="Production Marketing Site" data-gbp="2400" data-weeks="3">
+                <span>Production Marketing Site</span>
+              </span>
+              <span class="nums">£2,400</span>
+            </label>
+            <label class="est__opt">
+              <span class="est__opt-label">
+                <input type="checkbox" data-name="Monthly Design Retainer" data-gbp="950" data-weeks="4">
+                <span>Monthly Retainer</span>
+              </span>
+              <span class="nums">£950</span>
+            </label>
+          </div>
+          <div class="est__summary">
+            <div class="est__line">
+              <span>Estimated total (GBP)</span>
+              <span class="est__total nums" data-est-total>GBP £3,850</span>
+            </div>
+            <div class="est__line">
+              <span>50% booking deposit</span>
+              <span class="nums" data-est-deposit>GBP £1,925</span>
+            </div>
+            <div class="est__line">
+              <span>Target turnaround</span>
+              <span class="nums" data-est-weeks>5–6 weeks</span>
+            </div>
+          </div>
+          <a class="button button--ochre" data-est-cta href="mailto:tianyi_ling@zju.edu.cn?subject=Project%20Invoice%20Enquiry%20%E2%80%94%20GBP">Request GBP invoice</a>
+        </div>
+      </div>
+
+      <div class="pricing__right" data-reveal>
+        <div>
+          <div class="pricing__group">
+            <h3 class="pricing__group-title">Brand &amp; Visual Identity</h3>
+            <div class="pricing__item">
+              <div class="pricing__row">
+                <span>Core Logotype &amp; Marks</span>
+                <span class="nums">GBP £850</span>
+              </div>
+              <p class="pricing__desc">Primary wordmark, geometric emblem, monochrome rules, and SVG masters in ten business days.</p>
+            </div>
+            <div class="pricing__item">
+              <div class="pricing__row">
+                <span>Brand Identity System</span>
+                <span class="nums">£1,450</span>
+              </div>
+              <p class="pricing__desc">Typography pairing, colour palette ratios, layout templates, and full specification PDF.</p>
+            </div>
+            <div class="pricing__item">
+              <div class="pricing__row">
+                <span>Packaging &amp; Print Specs</span>
+                <span class="nums">£700</span>
+              </div>
+              <p class="pricing__desc">Press-ready CMYK artwork, stationery dielines, and paper stock notes.</p>
+            </div>
+          </div>
+
+          <div class="pricing__group">
+            <h3 class="pricing__group-title">Advisory &amp; Retainers</h3>
+            <div class="pricing__item">
+              <div class="pricing__row">
+                <span>Interface Audit</span>
+                <span class="nums">GBP £600</span>
+              </div>
+              <p class="pricing__desc">Written accessibility, typography, and conversion review across five key screens.</p>
+            </div>
+            <div class="pricing__item">
+              <div class="pricing__row">
+                <span>Monthly Design Retainer</span>
+                <span class="nums">£950</span>
+              </div>
+              <p class="pricing__desc">Up to 16 studio hours per calendar month; cancel anytime prior to renewal.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="pricing__group">
+            <h3 class="pricing__group-title">Web &amp; Frontend Engineering</h3>
+            <div class="pricing__item">
+              <div class="pricing__row">
+                <span>Single-Page Product Site</span>
+                <span class="nums">GBP £1,350</span>
+              </div>
+              <p class="pricing__desc">Custom responsive layout, semantic HTML, fluid CSS typography, and deployment setup.</p>
+            </div>
+            <div class="pricing__item">
+              <div class="pricing__row">
+                <span>UI Design System &amp; Tokens</span>
+                <span class="nums">£1,800</span>
+              </div>
+              <p class="pricing__desc">Figma component library, spacing tokens, and accessible interactive states.</p>
+            </div>
+            <div class="pricing__item">
+              <div class="pricing__row">
+                <span>Production Marketing Site</span>
+                <span class="nums">£2,400</span>
+              </div>
+              <p class="pricing__desc">Multi-page bespoke web build, performance optimisation, and legal page architecture.</p>
+            </div>
+            <div class="pricing__item">
+              <div class="pricing__row">
+                <span>Frontend Architecture Sprint</span>
+                <span class="nums">£1,100</span>
+              </div>
+              <p class="pricing__desc">One focused engineering week refactoring layout tokens, speed, and mobile structure.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: FAQ — Olive field split 5 to 7 -->
+    <section id="faq" class="faq wrap grid">
+      <div class="faq__left" data-reveal>
+        <h2 class="head">Client policies</h2>
+        <div class="faq__facts">
+          <span>Trader: Tianyi Ling (UK Sole Trader)</span>
+          <span>Payment processor: Stripe Payments UK Limited (GBP)</span>
+          <span>Refund window: 100% pre-work cancellation within 14 days</span>
+          <span>Support desk: <a class="link-plain" href="mailto:tianyi_ling@zju.edu.cn">tianyi_ling@zju.edu.cn</a></span>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq__item" open>
+            <summary>
+              <span>How are online payments processed?</span>
+              <svg class="faq__chevron" viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M2 5 L7 10 L12 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path>
+              </svg>
+            </summary>
+            <p class="faq__answer">Invoices are issued in British Pounds Sterling (GBP) and processed securely by Stripe Payments UK Limited, an Electronic Money Institution authorised by the UK Financial Conduct Authority. Card details are never handled or stored on this website.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>
+              <span>What is your refund and cancellation policy?</span>
+              <svg class="faq__chevron" viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M2 5 L7 10 L12 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path>
+              </svg>
+            </summary>
+            <p class="faq__answer">Deposits cancelled in writing within 14 days before project work commences are refunded 100% in GBP. Once production starts, any unused deposit balance is returned pro rata based on completed milestones within five business days.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>
+              <span>How and when are deliverables handed over?</span>
+              <svg class="faq__chevron" viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M2 5 L7 10 L12 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path>
+              </svg>
+            </summary>
+            <p class="faq__answer">Every deliverable is digital: Figma libraries, brand specification PDFs, and Git repositories or static deployment packages. Typical turnaround runs two to six weeks with weekly review links.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>
+              <span>How do I lodge a complaint or billing query?</span>
+              <svg class="faq__chevron" viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M2 5 L7 10 L12 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path>
+              </svg>
+            </summary>
+            <p class="faq__answer">Write directly to tianyi_ling@zju.edu.cn with your invoice number. Queries are acknowledged within two UK business days and resolved formally within ten UK business days.</p>
+          </details>
+        </div>
+
+        <div class="faq__actions">
+          <a class="button button--bone" href="terms.html">Read full policies</a>
+          <a class="link-plain" href="refund-policy.html">Refund &amp; cancellation terms</a>
+        </div>
+      </div>
+
+      <div class="faq__right" data-reveal>
+        <figure class="faq__tall">
+          <img class="cover" src="assets/south-bank-london-brutalist-angles.jpg" width="1096" height="1469" alt="South Bank London concrete elevation in crisp afternoon shadows" loading="lazy" decoding="async">
+        </figure>
+        <figure class="faq__overlap">
+          <img class="cover" src="assets/guy-s-hospital-london-england-tower.webp" width="1022" height="1024" alt="Detail of Guy's Tower concrete ribs in London" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 5: Contact, Sentence, portrait, two links -->
+    <section id="contact" class="contact wrap">
+      <div class="grid contact__row" data-reveal>
+        <p class="contact__statement">Direct commissions for brand systems and frontend websites are open now.</p>
+
+        <figure class="contact__photo">
+          <img class="cover" src="assets/studio-swatches.jpg" width="900" height="1200" alt="Material colour proofs and correspondence stationery on the studio desk" loading="lazy" decoding="async">
+        </figure>
+
+        <div class="contact__details">
+          <p class="contact__prompt">Commission or billing desk</p>
+          <div class="contact__links">
+            <a class="link-plain" href="mailto:tianyi_ling@zju.edu.cn">tianyi_ling@zju.edu.cn</a>
+            <a class="link-plain" href="#pricing">Build GBP scope estimate</a>
+          </div>
+          <p class="contact__meta">Tianyi Ling (UK Sole Trader) · <span data-uk-address>London, United Kingdom</span> · <span data-uk-phone>Mon–Fri 09:00–17:30 GMT</span> · Replies within one business day.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: Columns above, wordmark below -->
+  <footer class="site-footer wrap">
+    <div class="grid site-footer__cols">
+      <div class="site-footer__col">
+        <span class="site-footer__col-title">Trader</span>
+        <span>Tianyi Ling (Sole Trader)</span>
+        <span>t/a Ling Digital Studio</span>
+        <span data-uk-address>London, United Kingdom</span>
+      </div>
+      <div class="site-footer__col">
+        <span class="site-footer__col-title">Navigation</span>
+        <a href="#about">Sole trader practice</a>
+        <a href="#work">Selected craft</a>
+        <a href="#pricing">Fees in GBP</a>
+        <a href="#faq">Client policies</a>
+      </div>
+      <div class="site-footer__col">
+        <span class="site-footer__col-title">Compliance &amp; Legal</span>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="refund-policy.html">Refund &amp; Cancellation</a>
+        <a href="complaints.html">Complaints Procedure</a>
+      </div>
+      <div class="site-footer__col">
+        <span class="site-footer__col-title">Support</span>
+        <a href="mailto:tianyi_ling@zju.edu.cn">tianyi_ling@zju.edu.cn</a>
+        <span data-uk-phone>Mon–Fri, 09:00–17:30 GMT</span>
+        <span>Settlement: GBP (£)</span>
+      </div>
+    </div>
+
+    <div class="site-footer__wordmark" aria-hidden="true">
+      <svg viewBox="0 0 1200 130" role="img">
+        <text x="0" y="108" fill="currentColor" font-family="Clash Grotesk, Helvetica Neue, Arial, sans-serif" font-size="112" font-weight="400" letter-spacing="-4" textLength="1200" lengthAdjust="spacingAndGlyphs">Ling Digital Studio</text>
+      </svg>
+    </div>
+
+    <div class="site-footer__legal">
+      <p>Tianyi Ling, Sole Trader, trading as Ling Digital Studio (United Kingdom). Online invoice payments are processed in GBP by Stripe Payments UK Limited, an Electronic Money Institution authorised by the Financial Conduct Authority.</p>
+      <p class="credits">Pictures: <a href="https://commons.wikimedia.org/wiki/File:South_Bank_London_brutalist_angles.jpg">“South Bank London brutalist angles”</a> by Man vyi, <a href="https://creativecommons.org/publicdomain/mark/1.0/">public domain</a>, via Wikimedia Commons; <a href="https://www.rawpixel.com/image/13975032/photo-image-sky-hospital-public-domain">“Guy's Hospital, London, England: tower”</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via rawpixel; <a href="https://commons.wikimedia.org/w/index.php?curid=24727392">“Brownfield Estate buildings”</a> by Graeme Maclean, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</p>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>
